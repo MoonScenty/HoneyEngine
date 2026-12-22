@@ -1,0 +1,13 @@
+{
+  "itemGroup.honeyengine": "Example Mod Tab",
+  "block.honeyengine.example_block": "Example Block",
+  "item.honeyengine.example_item": "Example Item",
+
+  "honeyengine.configuration.title": "Honey Engine Configs",
+  "honeyengine.configuration.section.honeyengine.common.toml": "Honey Engine Configs",
+  "honeyengine.configuration.section.honeyengine.common.toml.title": "Honey Engine Configs",
+  "honeyengine.configuration.items": "Item List",
+  "honeyengine.configuration.logDirtBlock": "Log Dirt Block",
+  "honeyengine.configuration.magicNumberIntroduction": "Magic Number Text",
+  "honeyengine.configuration.magicNumber": "Magic Number"
+}
