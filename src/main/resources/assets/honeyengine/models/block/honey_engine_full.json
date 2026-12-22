@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "top": "minecraft:block/honey_block_top",
+    "bottom": "minecraft:block/blast_furnace_top",
+    "side": "minecraft:block/honeycomb_block",
+    "front": "minecraft:block/blast_furnace_front"
+  }
+}
